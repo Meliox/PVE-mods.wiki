@@ -2,7 +2,7 @@ Welcome to the PVE-mods wiki!
 
 
 #Development note:
-## Debug external sensor -j out,
+## Debug external sensor -j output
 In /usr/share/perl5/PVE/API2/Nodes.pm
 Replace
 
